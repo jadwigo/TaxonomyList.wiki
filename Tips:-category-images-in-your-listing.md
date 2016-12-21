@@ -31,7 +31,7 @@ In your twig file you can then list the categories with images like this:
     {% for item in list %}
         <li>
             <a class="taxonomy-{{ item.slug }}" href="{{ item.link }}" title="{{ item.name }}">
-                <img src="{{ path('theme') }}/images/{{ item.slug }}.png" alt="{{ item.name }}">
+                <img src="{{ paths.theme }}/images/{{ item.slug }}.png" alt="{{ item.name }}">
             </a>
         </li>
     {% endfor %}
