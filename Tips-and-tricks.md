@@ -1,1 +1,0 @@
-On this page you can see some tips on how to use the TaxonomyList extension in your site.
